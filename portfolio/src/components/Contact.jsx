@@ -59,9 +59,9 @@ const Contact = () => {
               <a href="https://linkedin.com/in/sujalshresthaa" target="_blank" rel="noreferrer">
                 <FaLinkedin />
               </a>
-              <a href="https://instagram.com/sujal.shresthaaa" target="_blank" rel="noreferrer">
+              {/* <a href="https://instagram.com/sujal.shresthaaa" target="_blank" rel="noreferrer">
                 <FaInstagram />
-              </a>
+              </a> */}
               <a href="https://github.com/Sujal-Shrestha-SS" target="_blank" rel="noreferrer">
                 <FaGithub />
               </a>
