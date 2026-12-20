@@ -49,7 +49,7 @@ const Home = () => {
               digital solutions.
             </Description>
             <Buttons>
-              <PrimaryBtn href="/resume.pdf" download>Download Resume</PrimaryBtn>
+              <PrimaryBtn href="/Resume-Sujal-Shrestha.pdf" download>Download Resume</PrimaryBtn>
               <SecondaryBtn href="#contact">Contact Me</SecondaryBtn>
             </Buttons>
           </Hero>
