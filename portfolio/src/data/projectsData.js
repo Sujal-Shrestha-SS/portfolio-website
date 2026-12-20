@@ -36,8 +36,11 @@ const projects = [
     // link: "https://interviewiq.netlify.app",
     gallery: [
       "images/InterviewIQ.png",
-      "images/designs/Design1.jpg",
-      "images/designs/Design2.jpg"
+      "images/interview-setup.png",
+      "images/interview-session.png",
+      "images/interview-analytics.png",
+      "images/interview-history.png",
+      
     ],
     description: "This is an intelligent interview preparation platform"
   }
