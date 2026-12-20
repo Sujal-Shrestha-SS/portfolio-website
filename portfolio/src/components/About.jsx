@@ -1,7 +1,7 @@
 import React from 'react'
 import styled from 'styled-components'
 import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaGitAlt, FaPhp } from 'react-icons/fa'
-import { SiMysql } from "react-icons/si";
+import { SiMysql, SiNodedotjs, SiExpress, SiMongodb } from 'react-icons/si'
 
 const About = () => {
   return (
@@ -52,6 +52,9 @@ const About = () => {
                 <TechItem><FaGitAlt /><span>Git</span></TechItem>
                 <TechItem><FaPhp /><span>PHP</span></TechItem>
                 <TechItem><SiMysql /><span>MySQL</span></TechItem>
+                <TechItem><SiNodedotjs /><span>Node.js</span></TechItem>
+                <TechItem><SiExpress /><span>Express.js</span></TechItem>
+                <TechItem><SiMongodb /><span>MongoDB</span></TechItem>
               </TechList>
             </InfoCard>
           </InfoRow>
