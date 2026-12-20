@@ -13,10 +13,10 @@ const projects = [
     description: "This is a football club management system"
   },
   {
-    title: "StriveX",
-    image: "images/StriveX.png",
-    link: "https://strivex.rf.gd",
-    description: "This is a tournament management system"
+    title: "BooksOnline",
+    image: "images/BooksOnline.png",
+    link: "https://booksonlinee.vercel.app",
+    description: "This is an online bookstore platform"
   },
   {
     title: "Groovio",
@@ -34,6 +34,11 @@ const projects = [
     title: "InterviewIQ",
     image: "images/InterviewIQ.png",
     // link: "https://interviewiq.netlify.app",
+    gallery: [
+      "images/InterviewIQ.png",
+      "images/designs/Design1.jpg",
+      "images/designs/Design2.jpg"
+    ],
     description: "This is an intelligent interview preparation platform"
   }
 ]
